@@ -1,9 +1,17 @@
 {
   "version": 1,
   "whitelistEnabled": false,
-  "admins": ["JessyIsCute"],
+  "admins": [
+    "JessyIsCute"
+  ],
   "wardens": [],
   "whitelist": [],
   "banned": [],
-  "presets": {}
+  "presets": {
+    "JessyIsCute": {
+      "Maid Main": {
+        "points": []
+      }
+    }
+  }
 }
