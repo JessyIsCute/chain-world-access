@@ -53,43 +53,43 @@
           ],
           [
             0,
-            0.012,
-            0.0059,
+            0.0165,
+            -0.0037,
             -0.0033,
             0,
             0,
             1,
-            0.04
+            0.026
           ],
           [
             0,
-            0.0003,
-            0.0682,
+            -0.0029,
+            0.0602,
             0.0003,
             0,
             0,
             1,
-            0.0216
+            0.019
           ],
           [
-            -0.028,
-            0.0423,
-            0.0562,
+            -0.0278,
+            0.0421,
+            0.056,
             0.0003,
             0,
             0,
             1,
-            0.0135
+            0.0111
           ],
           [
-            0.028,
-            0.0423,
-            0.0562,
+            0.0278,
+            0.0421,
+            0.056,
             0.0003,
             0,
             0,
             1,
-            0.0135
+            0.0111
           ],
           [
             0,
@@ -103,16 +103,16 @@
           ],
           [
             0,
-            -0.0308,
-            -0.0616,
-            -0.3827,
-            0,
-            0,
-            0.9239,
-            0.0111
+            -0.072,
+            -0.0452,
+            -0.2699,
+            -0.0006,
+            -0.0002,
+            0.9629,
+            0.006
           ]
         ],
-        "note": "measured from the porybase rig (0.7 scale, eye height 0.986): eyes on the face surface (the eye bones sit 6 cm inside the head), mouth 4 cm below, wrists 2 cm up the forearm. Tweak with the sliders, Print fit, paste over."
+        "note": "measured from Maid Main's own props on the porybase rig (0.7 scale, eye height 0.986): neck = centre of her collar band (collar diameter 5.2 cm), mouth = front of the face at her gag, eyes on the eye surface (visor / blindfold sized to clear her 12 cm head), ass = base of her plug, angled like it. Wrists / ankles / vulva unchanged."
       }
     }
   }
