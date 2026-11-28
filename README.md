@@ -9,6 +9,7 @@
 - `presets`: fitting profiles per display name, 5 slots each:
   `"Name": { "Profile name": { "slot": 1, "points": [[px,py,pz, qx,qy,qz,qw, size] x 10] } }`.
   `slot` (1-5) is optional; profiles without one fill the free slots in order.
+  `avatar` (optional, `"avtr_..."`): the avatar this profile is for; the fitting room's clone pedestal shows it (a private avatar only to its uploader).
 
 ## Profile sync
 
